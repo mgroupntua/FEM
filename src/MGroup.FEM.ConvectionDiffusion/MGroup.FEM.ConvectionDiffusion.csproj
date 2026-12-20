@@ -1,7 +1,10 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>netstandard2.1</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
     <Authors>Orestis Papas, Theofilos Christodoulou, Yiannis Kalogeris</Authors>
     <Product>MSolve</Product>
     <Description>A series of classes of finite elements for the solution of problems adhering to Constitutive.ConvectionDiffusion laws</Description>
