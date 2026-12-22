@@ -1,7 +1,10 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>netstandard2.1</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
     <Authors>George Stavroulakis, Serafeim Bakalakos, Dimitris Tsapetis, Gerasimos Sotiropoulos, George Soimoiris</Authors>
     <Product>MSolve</Product>
     <Description>A series of classes of structural mechanics finite elements for the solution of problems adhering to Constitutive.Structural laws</Description>
@@ -21,7 +24,7 @@
   </ItemGroup>
 
   <ItemGroup Condition="'$(UseLocalMSolveProjects)' == 'false'">
-    <PackageReference Include="MGroup.Constitutive.Structural" Version="0.2.0-unstable.89" />
+    <PackageReference Include="MGroup.Constitutive.Structural" Version="0.2.0-unstable.93" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(UseLocalMSolveProjects)' == 'true'">
