@@ -24,7 +24,7 @@
   </ItemGroup>
 
   <ItemGroup Condition="'$(UseLocalMSolveProjects)' == 'false'">
-    <PackageReference Include="MGroup.MSolve.Core" Version="0.2.0-unstable.118" />
+    <PackageReference Include="MGroup.MSolve.Core" Version="0.2.0-unstable.123" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(UseLocalMSolveProjects)' == 'true'">

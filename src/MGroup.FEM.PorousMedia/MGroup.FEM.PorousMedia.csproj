@@ -24,7 +24,7 @@
   </ItemGroup>
 
   <ItemGroup Condition="'$(UseLocalMSolveProjects)' == 'false'">
-    <PackageReference Include="MGroup.Constitutive.PorousMedia" Version="0.2.0-unstable.89" />
+    <PackageReference Include="MGroup.Constitutive.PorousMedia" Version="0.2.0-unstable.93" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(UseLocalMSolveProjects)' == 'true'">
